@@ -1,42 +1,41 @@
-# iot-lab-2025
-Team IoT Homework 1 - Lab assignment
+Lab Work #6: File Operations and Exception Handling
 
-# Лабораторна робота №6: Робота з файлами та обробка винятків
+Task Description
+Develop a class for working with XML files that includes basic operations for reading, writing, and appending data, along with an exception handling system and operation logging.
+Main objectives:
 
-## Опис завдання
+Task 1: Create a file handling class with file existence validation
+Task 2: Implement methods for reading, writing, and appending to XML files
+Task 3: Develop custom exceptions (FileNotFound, FileCorrupted)
+Task 4: Create a parameterized decorator for operation logging
+Task 5: Implement logging to console and file
 
-Розробити клас для роботи з XML-файлами, який включає базові операції читання, запису та дописування даних, а також систему обробки винятків та логування операцій.
+Features
+File handling class:
 
-Основні завдання:
-- Завдання 1: Створити клас для роботи з файлами з валідацією існування файлу
-- Завдання 2: Реалізувати методи читання, запису та дописування у XML-файл
-- Завдання 3: Розробити власні винятки (FileNotFound, FileCorrupted)
-- Завдання 4: Створити параметризований декоратор для логування операцій
-- Завдання 5: Реалізувати логування у консоль та файл
+Check file existence during initialization
+Read XML file contents
+Write data to file (overwriting existing content)
+Append data to file (preserving previous content)
 
-## Функціональні можливості
+Custom exceptions:
 
-Клас для роботи з файлами:
-- Перевірка існування файлу при ініціалізації
-- Читання вмісту XML-файлу
-- Запис даних у файл (з перезаписом)
-- Дописування даних у файл (зберігаючи попередній вміст)
+FileNotFoundError - raised when file is not found
+FileCorruptedError - raised when file is corrupted or access issues occur
 
-Власні винятки:
-- FileNotFoundError - викликається, коли файл не знайдено
-- FileCorruptedError - викликається при пошкодженні файлу або проблемах з доступом
+Logging decorator:
 
-Декоратор логування:
-- Параметр mode="console" - логування в консоль
-- Параметр mode="file" - логування у текстовий файл
-- Автоматична обробка та логування винятків у декорованих методах
+Parameter mode="console" - logs to console
+Parameter mode="file" - logs to text file
+Automatic exception handling and logging in decorated methods
 
-## Структура проекту
-- lab6.py - клас для роботи з файловими операціями та декоратор logged
-- README.md - опис лабораторної роботи
+Project Structure
 
-## Як запустити
+lab6.py - class for file operations and logged decorator
+README.md - lab work description
 
-1. Переконайтесь, що у вас встановлений Python 3.
-2. Клонувати або завантажити репозиторій.
-3. Запустити файл lab6.py через командний рядок.
+How to Run
+
+Make sure you have Python 3 installed.
+Clone or download the repository.
+Run the lab6.py file through the command line.
